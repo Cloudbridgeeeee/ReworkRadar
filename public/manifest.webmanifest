@@ -1,0 +1,16 @@
+{
+  "name": "ReworkRadar",
+  "short_name": "ReworkRadar",
+  "description": "Rework intelligence for professional-service firms. It analyses project versions, client feedback and time records to classify why revisions happen, whether from unclear briefs, scope changes or internal mistakes, and flags emerging scope problems early so project leads can act.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3eee3",
+  "theme_color": "#f3eee3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

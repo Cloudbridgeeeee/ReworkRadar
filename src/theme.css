@@ -1,0 +1,34 @@
+/* Brand tokens for ReworkRadar. Graphite and markup red: the colour of a revision note.
+   Generated from the theme in src/config/business.ts. */
+@theme {
+  --font-display: "Spectral", ui-serif, Georgia, serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-canvas: #f3eee3;
+  --color-surface: #faf9f4;
+  --color-raised: #e3dfd5;
+  --color-ink: #12171b;
+  --color-soft: #515353;
+  --color-faint: #8e8d89;
+  --color-line: #12171b;
+  --color-accent: #2f3e46;
+  --color-accent2: #e76f51;
+  --color-accent3: #efc3b1;
+  --color-mint: #dad7cf;
+  --color-deep: #222d32;
+  --color-on-accent: #f3eee3;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
+
+  --radius-card: 22px;
+  --radius-ctl: 12px;
+  --radius-btn: 999px;
+}
+
+:root {
+  color-scheme: light;
+  --display-weight: 600;
+  --display-tracking: -0.02em;
+}

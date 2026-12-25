@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f3eee3"/>
+  <rect x="770" y="0" width="430" height="630" fill="#2f3e46"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="24" cy="24" r="16" fill="none" stroke="#2f3e46" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#e76f51" stroke-width="8" /></g>
+  <text x="152" y="122" font-family="Spectral, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#12171b" letter-spacing="-1">ReworkRadar</text>
+  <text x="80" y="300" font-family="Spectral, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#12171b" letter-spacing="-2">Find the real cause</text>
+  <text x="80" y="376" font-family="Spectral, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#12171b" letter-spacing="-2">behind every revision.</text>
+  <rect x="80" y="422" width="160" height="6" rx="3" fill="#e76f51"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="24" cy="24" r="16" fill="none" stroke="#e76f51" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#f3eee3" stroke-width="8" /></g>
+  <text x="820" y="420" font-family="Spectral, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f3eee3" fill-opacity=".85">Know why the work</text>
+  <text x="820" y="454" font-family="Spectral, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f3eee3" fill-opacity=".85">keeps coming back.</text>
+</svg>
